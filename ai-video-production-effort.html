@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Three AI commercials, by the numbers</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/[email protected]/tabler-icons.min.css">
+<style>
+  :root {
+    --color-background-primary: #ffffff;
+    --color-background-secondary: #f7f6f3;
+    --color-background-tertiary: #f1efe8;
+    --color-text-primary: #1f1f1d;
+    --color-text-secondary: #5f5e5a;
+    --color-text-tertiary: #888780;
+    --color-border-tertiary: rgba(0,0,0,0.10);
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --font-serif: "Iowan Old Style", Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.5rem;
+    background: var(--color-background-tertiary);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--color-background-primary);
+    border-radius: var(--border-radius-lg);
+    padding: 2rem 2rem 2.5rem;
+    border: 0.5px solid var(--color-border-tertiary);
+  }
+  h2 { font-size: 22px; font-weight: 500; margin: 0 0 6px; color: var(--color-text-primary); }
+  h3 { font-size: 16px; font-weight: 500; margin: 0 0 8px; color: var(--color-text-primary); }
+  p { margin: 0; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  .subtitle { font-size: 14px; color: var(--color-text-secondary); margin: 0 0 16px; line-height: 1.6; }
+  .quote { background: var(--color-background-secondary); border-left: 3px solid var(--color-text-primary); border-radius: 0; padding: 14px 18px; margin-bottom: 1.5rem; font-family: var(--font-serif); font-size: 17px; font-style: italic; line-height: 1.5; }
+  .metric-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 1.5rem; }
+  .metric-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem; }
+  .metric-label { font-size: 13px; color: var(--color-text-secondary); margin: 0 0 4px; }
+  .metric-value { font-size: 28px; font-weight: 500; margin: 0; }
+  .project-table { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+  .table-header { display: grid; grid-template-columns: 1.5fr 0.7fr 0.7fr 0.7fr 0.7fr; gap: 12px; padding-bottom: 8px; border-bottom: 0.5px solid var(--color-border-tertiary); font-size: 12px; color: var(--color-text-tertiary); }
+  .table-row { display: grid; grid-template-columns: 1.5fr 0.7fr 0.7fr 0.7fr 0.7fr; gap: 12px; align-items: center; padding: 14px 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .table-row.last { border-bottom: none; }
+  .project-name { font-size: 15px; font-weight: 500; margin: 0; }
+  .project-desc { font-size: 12px; color: var(--color-text-secondary); margin: 2px 0 0; }
+  .stat-num { font-size: 16px; font-weight: 500; text-align: right; margin: 0; }
+  .stat-num-sm { font-size: 14px; color: var(--color-text-secondary); text-align: right; margin: 0; }
+  .text-right { text-align: right; }
+  .loop-box { background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 1.25rem 1rem; margin-bottom: 1.5rem; }
+  .loop-flow { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px; }
+  .loop-step { padding: 8px 12px; border-radius: var(--border-radius-md); font-size: 13px; font-weight: 500; }
+  .step-1 { background: #EEEDFE; color: #3C3489; }
+  .step-2 { background: #E1F5EE; color: #0F6E56; }
+  .step-3 { background: #FAECE7; color: #712B13; }
+  .step-final { background: #F1EFE8; color: #2C2C2A; }
+  .loop-arrow { color: var(--color-text-tertiary); font-size: 18px; }
+  .loop-caption { font-size: 13px; color: var(--color-text-secondary); margin: 16px 0 0; text-align: center; line-height: 1.5; }
+  .chart-wrap { position: relative; width: 100%; height: 260px; margin-bottom: 1.5rem; }
+  .note-box { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 14px 16px; }
+  .note-label { font-size: 13px; color: var(--color-text-secondary); margin: 0 0 6px; }
+  .note-text { font-size: 14px; margin: 0; line-height: 1.7; }
+  .note-text-spaced { font-size: 14px; margin: 0 0 10px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="container">
+<h2 class="sr-only">Production effort across three AI video projects, with totals, per-project breakdown, and visualization of the iteration loop required for each shot.</h2>
+
+<h2>Three AI commercials, by the numbers</h2>
+<p class="subtitle">Production effort across the three :30 spots created in this project.</p>
+
+<div class="quote">AI makes the impossible affordable. It does not make the difficult automatic.</div>
+
+<div class="metric-grid">
+  <div class="metric-card">
+    <p class="metric-label">Total prompts written</p>
+    <p class="metric-value">120</p>
+  </div>
+  <div class="metric-card">
+    <p class="metric-label">Total video generations</p>
+    <p class="metric-value">180</p>
+  </div>
+  <div class="metric-card">
+    <p class="metric-label">Total AI hours</p>
+    <p class="metric-value">~43</p>
+  </div>
+</div>
+
+<div class="project-table">
+  <div class="table-header">
+    <span>Project</span>
+    <span class="text-right">Prompts</span>
+    <span class="text-right">Generations</span>
+    <span class="text-right">AI hours</span>
+    <span class="text-right">Per shot</span>
+  </div>
+
+  <div class="table-row">
+    <div>
+      <p class="project-name">A little less paper</p>
+      <p class="project-desc">Wes-styled musical, AP manager</p>
+    </div>
+    <p class="stat-num">40</p>
+    <p class="stat-num">55</p>
+    <p class="stat-num">14</p>
+    <p class="stat-num-sm">8 prompts</p>
+  </div>
+
+  <div class="table-row">
+    <div>
+      <p class="project-name">The CFO</p>
+      <p class="project-desc">CFO groove to "Tell Me Something Good"</p>
+    </div>
+    <p class="stat-num">30</p>
+    <p class="stat-num">45</p>
+    <p class="stat-num">11</p>
+    <p class="stat-num-sm">10 prompts</p>
+  </div>
+
+  <div class="table-row last">
+    <div>
+      <p class="project-name">Everywhere I go</p>
+      <p class="project-desc">Comdata trucker spot, Cat Clyde track</p>
+    </div>
+    <p class="stat-num">50</p>
+    <p class="stat-num">80</p>
+    <p class="stat-num">18</p>
+    <p class="stat-num-sm">4 prompts</p>
+  </div>
+</div>
+
+<h3>What each shot actually required</h3>
+<p class="subtitle">A single five-second clip in the final spot did not come from a single prompt. It came from a loop. The cycle below repeated several times for almost every shot in every project.</p>
+
+<div class="loop-box">
+  <div class="loop-flow">
+    <div class="loop-step step-1">Concept</div>
+    <i class="ti ti-arrow-right loop-arrow" aria-hidden="true"></i>
+    <div class="loop-step step-1">Write prompt</div>
+    <i class="ti ti-arrow-right loop-arrow" aria-hidden="true"></i>
+    <div class="loop-step step-2">Generate</div>
+    <i class="ti ti-arrow-right loop-arrow" aria-hidden="true"></i>
+    <div class="loop-step step-2">Review</div>
+    <i class="ti ti-arrow-right loop-arrow" aria-hidden="true"></i>
+    <div class="loop-step step-3">Revise prompt</div>
+    <i class="ti ti-arrow-right loop-arrow" aria-hidden="true"></i>
+    <div class="loop-step step-3">Regenerate</div>
+    <i class="ti ti-arrow-right loop-arrow" aria-hidden="true"></i>
+    <div class="loop-step step-final">Repeat</div>
+  </div>
+  <p class="loop-caption">For 158 final generations, this loop was run, on average, 4 to 10 times per shot.</p>
+</div>
+
+<div class="chart-wrap">
+  <canvas id="effortChart" role="img" aria-label="Grouped bar chart comparing prompts, generations, and AI hours across the three projects.">A little less paper: 40 prompts, 55 generations, 14 hours. The CFO: 30 prompts, 45 generations, 11 hours. Everywhere I go: 50 prompts, 80 generations, 18 hours.</canvas>
+</div>
+
+<div class="note-box">
+  <p class="note-label">What "AI hours" includes</p>
+  <p class="note-text-spaced">Time spent in Claude writing and revising prompts, time waiting for and running video generations, time reviewing takes and deciding what to fix.</p>
+  <p class="note-label">What it does not include</p>
+  <p class="note-text">Editing, audio mixing, music licensing, color correction, type-on-screen design, brand reviews, stakeholder approvals, or the conversations that shaped what each shot needed to say. The AI generated the pictures. Everything else is still the job.</p>
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const ctx = document.getElementById('effortChart');
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['A little less paper', 'The CFO', 'Everywhere I go'],
+    datasets: [
+      { label: 'Prompts written', data: [40, 30, 50], backgroundColor: '#7F77DD' },
+      { label: 'Video generations', data: [55, 45, 80], backgroundColor: '#1D9E75' },
+      { label: 'AI hours', data: [14, 11, 18], backgroundColor: '#D85A30' }
+    ]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    layout: { padding: { top: 8 } },
+    plugins: {
+      legend: {
+        position: 'top',
+        align: 'start',
+        labels: { boxWidth: 10, boxHeight: 10, font: { size: 12 }, padding: 16 }
+      }
+    },
+    scales: {
+      y: { beginAtZero: true, grid: { color: 'rgba(0,0,0,0.06)' } },
+      x: { grid: { display: false } }
+    }
+  }
+});
+</script>
+</body>
+</html>
